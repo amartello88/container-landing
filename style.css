@@ -539,3 +539,23 @@ footer {
 .whatsapp-float:hover {
   transform: scale(1.1);
 }
+.logo {
+  background-color: var(--light-bg);
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.logo-img {
+  height: 110px;
+  width: auto;
+  mix-blend-mode: multiply;
+}
+
+.nav-container {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
