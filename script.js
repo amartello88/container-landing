@@ -124,3 +124,12 @@ document.addEventListener('click', (e) => {
     menu.classList.remove('active');
   }
 });
+
+document.addEventListener('keydown', (e) => {
+  const lightbox = document.getElementById('lightbox');
+  if (getComputedStyle(lightbox).display === 'none') return;
+
+  if (e.key === 'ArrowRight') lightbox.querySelector('.next').click();
+  if (e.key === 'ArrowLeft') lightbox.querySelector('.prev').click();
+  if (e.key === 'Escape') lightbox.querySelector('.close').click();
+});
