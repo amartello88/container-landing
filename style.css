@@ -559,3 +559,14 @@ footer {
   padding-top: 10px;
   padding-bottom: 10px;
 }
+
+@media (max-width: 768px) {
+  .nav-menu {
+    padding: 0 40px 25px;
+  }
+
+  .nav-container {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
